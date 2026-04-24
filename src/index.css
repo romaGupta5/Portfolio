@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --font-body: 'Space Grotesk', sans-serif;
+  --font-display-family: 'Sora', sans-serif;
+  --ui-page: #f4eee6;
+  --ui-card: #fff8f1;
+  --ui-card-strong: #ffffff;
+  --ui-primary: #10233b;
+  --ui-secondary: #56677b;
+  --ui-muted: #788ba0;
+  --ui-line: #d9e3eb;
+  --ui-brand: #2f8f83;
+  --ui-brand-soft: #d8f5ef;
+  --ui-accent: #ca6b43;
+  --ui-shadow: 0 24px 80px rgba(16, 35, 59, 0.1);
+}
+
+html[data-theme='dark'] {
+  --ui-page: #07111b;
+  --ui-card: #0d1c2c;
+  --ui-card-strong: #12263a;
+  --ui-primary: #f2f7fb;
+  --ui-secondary: #a4b6c8;
+  --ui-muted: #86a0b5;
+  --ui-line: #24384d;
+  --ui-brand: #5ad1c0;
+  --ui-brand-soft: rgba(90, 209, 192, 0.12);
+  --ui-accent: #f2a069;
+  --ui-shadow: 0 28px 90px rgba(0, 0, 0, 0.34);
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display-family);
+  --color-page: var(--ui-page);
+  --color-card: var(--ui-card);
+  --color-card-strong: var(--ui-card-strong);
+  --color-primary: var(--ui-primary);
+  --color-secondary: var(--ui-secondary);
+  --color-muted: var(--ui-muted);
+  --color-line: var(--ui-line);
+  --color-brand: var(--ui-brand);
+  --color-brand-soft: var(--ui-brand-soft);
+  --color-accent: var(--ui-accent);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--ui-page);
+  color: var(--ui-primary);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--ui-brand) 26%, transparent);
+  color: var(--ui-primary);
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display-family);
+    letter-spacing: -0.03em;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply border border-line/70 bg-card/80 backdrop-blur-2xl;
+    box-shadow: var(--ui-shadow);
+  }
+
+  .section-shell {
+    @apply scroll-mt-28 py-20 sm:py-24;
+  }
+
+  .section-description {
+    @apply max-w-2xl text-base leading-7 text-secondary sm:text-lg;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-2 rounded-full border border-line/80 bg-card-strong/80 px-4 py-2 text-sm font-medium text-secondary;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-page transition duration-300 hover:-translate-y-0.5 hover:bg-brand hover:text-white;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 rounded-full border border-line bg-card/90 px-5 py-3 text-sm font-semibold text-primary transition duration-300 hover:-translate-y-0.5 hover:border-brand hover:text-brand;
+  }
+}
+
+.page-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--ui-primary) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--ui-primary) 8%, transparent) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.42), transparent 90%);
+  opacity: 0.3;
+}
+
+.page-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(96px);
+  opacity: 0.7;
+}
+
+.page-orb-one {
+  top: -7rem;
+  left: -8rem;
+  height: 24rem;
+  width: 24rem;
+  background: color-mix(in srgb, var(--ui-brand) 36%, transparent);
+}
+
+.page-orb-two {
+  right: -5rem;
+  top: 20rem;
+  height: 18rem;
+  width: 18rem;
+  background: color-mix(in srgb, var(--ui-accent) 24%, transparent);
+}
+
+.page-orb-three {
+  bottom: 4rem;
+  left: 40%;
+  height: 14rem;
+  width: 14rem;
+  background: color-mix(in srgb, var(--ui-brand) 20%, transparent);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--ui-brand) 40%, var(--ui-page));
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

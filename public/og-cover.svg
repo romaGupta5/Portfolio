@@ -1,0 +1,17 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#07111B"/>
+  <circle cx="186" cy="122" r="180" fill="#2F8F83" fill-opacity="0.26"/>
+  <circle cx="1032" cy="486" r="166" fill="#CA6B43" fill-opacity="0.2"/>
+  <rect x="68" y="68" width="1064" height="494" rx="40" fill="white" fill-opacity="0.05" stroke="white" stroke-opacity="0.08"/>
+  <text x="118" y="218" fill="#5AD1C0" font-family="Sora, sans-serif" font-size="28" font-weight="700" letter-spacing="6">FULL STACK .NET DEVELOPER</text>
+  <text x="118" y="306" fill="#F2F7FB" font-family="Sora, sans-serif" font-size="76" font-weight="800">Roma Gupta</text>
+  <text x="118" y="378" fill="#A4B6C8" font-family="Space Grotesk, sans-serif" font-size="34" font-weight="500">Secure APIs • Microservices • Azure Fundamentals • Clean Architecture</text>
+  <rect x="118" y="432" width="232" height="64" rx="32" fill="#5AD1C0"/>
+  <text x="160" y="473" fill="#07111B" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700">Performance-first</text>
+  <rect x="810" y="140" width="220" height="120" rx="28" fill="white" fill-opacity="0.08"/>
+  <text x="854" y="190" fill="#A4B6C8" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="500">API response time</text>
+  <text x="860" y="236" fill="#F2F7FB" font-family="Sora, sans-serif" font-size="54" font-weight="800">35%</text>
+  <rect x="810" y="290" width="220" height="120" rx="28" fill="white" fill-opacity="0.08"/>
+  <text x="854" y="340" fill="#A4B6C8" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="500">Test coverage</text>
+  <text x="854" y="386" fill="#F2F7FB" font-family="Sora, sans-serif" font-size="54" font-weight="800">75%</text>
+</svg>

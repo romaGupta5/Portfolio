@@ -1,0 +1,29 @@
+<svg width="960" height="760" viewBox="0 0 960 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="760" rx="40" fill="#0D1C2C"/>
+  <rect x="40" y="40" width="880" height="680" rx="28" fill="#10233B"/>
+  <circle cx="786" cy="132" r="92" fill="#2F8F83" fill-opacity="0.22"/>
+  <circle cx="175" cy="612" r="122" fill="#CA6B43" fill-opacity="0.18"/>
+  <rect x="86" y="96" width="222" height="124" rx="22" fill="white" fill-opacity="0.08"/>
+  <rect x="112" y="126" width="94" height="12" rx="6" fill="#5AD1C0"/>
+  <rect x="112" y="154" width="126" height="42" rx="12" fill="white" fill-opacity="0.18"/>
+  <rect x="334" y="96" width="542" height="320" rx="24" fill="white" fill-opacity="0.08"/>
+  <path d="M388 350C439 287 497 320 548 264C599 208 653 238 710 180C752 138 788 154 822 178" stroke="#5AD1C0" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="548" cy="264" r="14" fill="#5AD1C0"/>
+  <circle cx="710" cy="180" r="14" fill="#F2A069"/>
+  <rect x="388" y="128" width="140" height="12" rx="6" fill="white" fill-opacity="0.24"/>
+  <rect x="388" y="156" width="236" height="12" rx="6" fill="white" fill-opacity="0.18"/>
+  <rect x="86" y="252" width="222" height="224" rx="22" fill="white" fill-opacity="0.08"/>
+  <circle cx="196" cy="334" r="68" stroke="#5AD1C0" stroke-width="22" stroke-linecap="round" stroke-dasharray="280 120"/>
+  <rect x="128" y="426" width="136" height="12" rx="6" fill="white" fill-opacity="0.2"/>
+  <rect x="128" y="450" width="102" height="12" rx="6" fill="#F2A069"/>
+  <rect x="334" y="446" width="542" height="224" rx="24" fill="white" fill-opacity="0.08"/>
+  <rect x="372" y="492" width="160" height="16" rx="8" fill="white" fill-opacity="0.22"/>
+  <rect x="372" y="528" width="242" height="16" rx="8" fill="white" fill-opacity="0.14"/>
+  <rect x="372" y="586" width="116" height="18" rx="9" fill="#5AD1C0"/>
+  <rect x="620" y="492" width="214" height="138" rx="20" fill="#12263A"/>
+  <rect x="650" y="536" width="22" height="64" rx="11" fill="#5AD1C0"/>
+  <rect x="692" y="508" width="22" height="92" rx="11" fill="white" fill-opacity="0.32"/>
+  <rect x="734" y="552" width="22" height="48" rx="11" fill="#F2A069"/>
+  <rect x="776" y="474" width="22" height="126" rx="11" fill="white" fill-opacity="0.24"/>
+  <text x="86" y="56" fill="#F2F7FB" font-family="Sora, sans-serif" font-size="28" font-weight="700">Healthcare Platform Dashboard Concept</text>
+</svg>
